@@ -1,0 +1,26 @@
+﻿@{
+    Layout = "_Layout";
+}
+
+@model Product
+
+<div class="row">
+    <div class="col-md-12 text-center">
+        <img src="@Model.ImageUrl" class="img-fluid rounded" />
+        <h6 class="display-6">@Model.ProductName</h6>
+        <p style="color:red">@Model.Price.ToString("c")</p>
+    </div>
+</div>
+<div class="btn-group">
+    <a class="btn btn-primary" asp-action="Index">
+        <i class="fa-solid fa-arrow-left"></i>
+        Geri Dön
+    </a>
+    <a asp-controller="Home" asp-action="Index" class="btn btn-outline-primary">
+        <i class="fa-solid fa-house"></i>
+        Home
+    </a>
+</div>
+@* <p>@Model.ProductName</p>
+<p>@Model.Price.ToString("c")</p> *@
+

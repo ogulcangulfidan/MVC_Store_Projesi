@@ -1,0 +1,16 @@
+﻿@model List<Category>
+@{
+    Layout = "_Layout";
+}
+
+<div class="text-center my-3">
+    <h1>Kategoriler</h1>
+</div>
+
+
+<ul class="list-group my-3">
+    @foreach (var item in Model)
+    {
+        <li class="list-group-item">@item.CategoryName</li>
+    }
+</ul>
